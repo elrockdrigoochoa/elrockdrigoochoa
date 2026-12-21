@@ -6,6 +6,7 @@
 </p>
 
 🌱 I’m currently learning React
+
 ⚡ Fun fact I love traveling & movies
 
 <h3 align="left">Connect with me:</h3>
