@@ -7,7 +7,7 @@
 
 🌱 I’m currently learning: React
 
-⚡ Fun fact I love: traveling & movies
+⚡ Fun fact I love: Traveling & Movies
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
