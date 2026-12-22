@@ -53,9 +53,9 @@
   <a href="https://reactrouter.com/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactrouter/reactrouter-original.svg" alt="React Router" width="40" height="40"/>
   </a>
-  <a href="https://headlessui.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/terravidhal/logoforge@main/logos/headlessui/icon.svg" alt="Headless UI" width="40" height="40"/>
-  </a>
+<a href="https://headlessui.com/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.jsdelivr.net/npm/@ticnob/icons@1/icons/headlessui.svg" alt="Headless UI" width="40" height="40"/>
+</a>
 
   <!-- State Management -->
   <a href="https://zustand.docs.pmnd.rs/" target="_blank" rel="noreferrer">
