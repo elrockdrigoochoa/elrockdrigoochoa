@@ -80,9 +80,9 @@
   <a href="https://postman.com" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
   </a>
-  <a href="https://fkhadra.github.io/react-toastify/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/fkhadra/react-toastify@main/website/static/img/logo.svg" alt="React Toastify" width="40" height="40"/>
-  </a>
+<a href="https://fkhadra.github.io/react-toastify/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/regular/bell.svg" alt="React Toastify" width="40" height="40"/>
+</a>
 
   <!-- Backend -->
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
