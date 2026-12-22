@@ -69,9 +69,9 @@
   <a href="https://zod.dev/" target="_blank" rel="noreferrer">
     <img src="https://brandlogos.sgp1.digitaloceanspaces.com/svg/logos/zod.svg" alt="Zod" width="40" height="40"/>
   </a>
-  <a href="https://valibot.dev/" target="_blank" rel="noreferrer">
-    <img src="https://valibot.dev/logo.svg" alt="Valibot" width="40" height="40"/>
-  </a>
+<a href="https://valibot.dev/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/open-circle/valibot/main/valibot.jpg" alt="Valibot" width="40" height="40"/>
+</a>
 
   <!-- APIs & Notifications -->
   <a href="https://axios-http.com/" target="_blank" rel="noreferrer">
